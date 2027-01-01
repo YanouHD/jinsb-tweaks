@@ -9,7 +9,7 @@ A source for [jinsb](https://github.com/34306/jinsb). In the app, open the **Sou
 Animated wallpapers that pause when the iPhone locks and react on the way to the Home Screen.
 
 - Needs "Stay without jinsb" (gear of the Log tab).
-- Made and tested on an iPhone Duo, iOS 27.2.1.
+- For every device jinsb supports. Tested on an iPhone Duo, iOS 27.2.1; not yet on other devices.
 - [Guide to making a background](tweaks/LiveWallpaper/GUIDE.md). Preview on a computer: `python3 preview.py`.
 
 The retro backgrounds are redrawn from scratch after the menus of the time. They use no official asset or code, and this project is not affiliated with Sony or SEGA, who own those names.

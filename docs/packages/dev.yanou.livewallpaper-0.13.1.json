@@ -1,11 +1,10 @@
 {
  "id": "dev.yanou.livewallpaper",
  "name": "LiveWallpaper",
- "version": "0.13.0",
+ "version": "0.13.1",
  "author": "yanou.dev()",
  "description": "Animated wallpapers: nature, retro consoles, synthwave, silk, space... They pause when the iPhone locks, and come alive on the way to the Home Screen.",
  "section": "Wallpaper",
- "only": "duo",
  "prefs": [
   {
    "key": "scene",
