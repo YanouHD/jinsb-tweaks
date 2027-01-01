@@ -1,0 +1,7 @@
+{
+  "id": "paper",
+  "title": "Paper Hills",
+  "base": 2,
+  "pace": 3.4,
+  "colors": ["#1B1240", "#5B2A9D", "#E0527E", "#FFB36B"]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "synthwave",
+  "title": "Synthwave",
+  "base": 1.9,
+  "pace": 3.4,
+  "colors": ["#150A33", "#5A219E", "#F0427F", "#FFC56B"]
+}

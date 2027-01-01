@@ -1,0 +1,7 @@
+{
+  "id": "sysconf",
+  "title": "PS2 System Configuration",
+  "base": 1.5,
+  "pace": 2.6,
+  "colors": ["#4C4076", "#1C4F9E", "#4FB4E6", "#F2F8FF"]
+}

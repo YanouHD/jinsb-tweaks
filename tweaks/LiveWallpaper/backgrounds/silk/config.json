@@ -1,0 +1,7 @@
+{
+  "id": "silk",
+  "title": "Silk",
+  "base": 1.2,
+  "pace": 4.5,
+  "colors": ["#130F26", "#4B3A9B", "#9C7BE8", "#F3CDF5"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "sea",
+  "title": "Sea",
+  "base": 0.9,
+  "pace": 4.2,
+  "credit": "Water [237], Matt Vianueva, https://www.shadertoy.com/view/tXjXDy, MIT",
+  "colors": ["#03122B", "#0B4A8F", "#2C8BD9", "#CBEBFF"]
+}

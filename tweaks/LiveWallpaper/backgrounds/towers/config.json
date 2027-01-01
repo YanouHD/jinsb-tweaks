@@ -1,0 +1,7 @@
+{
+  "id": "towers",
+  "title": "PS2 Towers",
+  "base": 0.95,
+  "pace": 2.3,
+  "colors": ["#000000", "#1238F0", "#9DA3C2", "#F2F5FF"]
+}

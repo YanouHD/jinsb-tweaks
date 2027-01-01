@@ -1,0 +1,7 @@
+{
+  "id": "aurora",
+  "title": "Northern Lights",
+  "base": 0.75,
+  "pace": 3.6,
+  "colors": ["#050B18", "#1FE0A0", "#2C8FD6", "#8A4FE0"]
+}

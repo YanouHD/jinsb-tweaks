@@ -1,0 +1,22 @@
+{
+  "id": "dev.yanou.livewallpaper",
+  "name": "LiveWallpaper",
+  "version": "0.13.0",
+  "author": "yanou.dev()",
+  "section": "Wallpaper",
+  "description": "Animated wallpapers: nature, retro consoles, synthwave, silk, space... They pause when the iPhone locks, and come alive on the way to the Home Screen.",
+  "only": "duo",
+  "prefs": [
+    { "key": "scene", "title": "Background", "kind": "choice", "default": "Topographic", "options": "backgrounds" },
+    { "key": "colors", "title": "Colors", "kind": "choice", "default": "From the background", "options": "palettes" },
+    { "key": "tempo", "title": "Speed", "kind": "slider", "default": 1, "min": 0, "max": 3, "step": 0.1 },
+    { "key": "size", "title": "Size", "kind": "slider", "default": 1, "min": 0.5, "max": 2, "step": 0.05 },
+    { "key": "rate", "title": "Refresh rate", "kind": "choice", "default": "60 Hz", "options": ["30 Hz", "60 Hz", "120 Hz"] },
+    { "key": "quality", "title": "Quality", "kind": "choice", "default": "Balanced", "options": ["Low", "Balanced", "High"] },
+    { "key": "color0", "title": "Custom background color", "kind": "text", "default": "#0B1020" },
+    { "key": "color1", "title": "Custom color 1", "kind": "text", "default": "#3A6FF7" },
+    { "key": "color2", "title": "Custom color 2", "kind": "text", "default": "#8B5CF6" },
+    { "key": "color3", "title": "Custom color 3", "kind": "text", "default": "#F5B5E0" },
+    { "kind": "note", "title": "The custom colors (#RRGGBB) are used when Colors is set to Custom." }
+  ]
+}

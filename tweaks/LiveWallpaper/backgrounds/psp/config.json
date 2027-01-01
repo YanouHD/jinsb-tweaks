@@ -1,0 +1,7 @@
+{
+  "id": "psp",
+  "title": "PSP Waves",
+  "base": 1.5,
+  "pace": 3.6,
+  "colors": ["#07104F", "#0F4FC0", "#3E9DF2", "#FFFFFF"]
+}

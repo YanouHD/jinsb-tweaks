@@ -1,0 +1,8 @@
+{
+  "id": "hyper",
+  "title": "Hyperspace",
+  "base": 1.6,
+  "pace": 4.6,
+  "lock": 6.5,
+  "colors": ["#050914", "#2C4A7C", "#7FB2E8", "#F0F8FF"]
+}

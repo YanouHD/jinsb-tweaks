@@ -1,0 +1,7 @@
+{
+  "id": "night",
+  "title": "Night Sky",
+  "base": 1,
+  "pace": 3.8,
+  "colors": ["#040818", "#15284F", "#40588C", "#E6EEFF"]
+}

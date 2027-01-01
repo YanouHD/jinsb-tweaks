@@ -1,0 +1,12 @@
+{
+  "Polar Night": ["#0C1424", "#2C4A7C", "#5E9BD1", "#D3ECFA"],
+  "OLED": ["#000000", "#39404E", "#8891A5", "#F4F7FC"],
+  "Ocean": ["#03122B", "#0B4A8F", "#2C8BD9", "#CBEBFF"],
+  "Lagoon": ["#06141F", "#0B4F71", "#1297A8", "#8FF0DC"],
+  "Aurora": ["#050B18", "#1FE0A0", "#2C8FD6", "#8A4FE0"],
+  "Twilight": ["#1B1240", "#5B2A9D", "#E0527E", "#FFB36B"],
+  "Ember": ["#090608", "#A62A0C", "#F47A1F", "#FFD9A0"],
+  "Forest": ["#08140F", "#1D5A41", "#6FA05A", "#E6DFA0"],
+  "Lavender": ["#130F26", "#4B3A9B", "#9C7BE8", "#F3CDF5"],
+  "Graphite": ["#0D0E10", "#3A3D44", "#82868F", "#E8EAEE"]
+}

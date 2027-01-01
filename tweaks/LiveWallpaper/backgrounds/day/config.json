@@ -1,0 +1,7 @@
+{
+  "id": "day",
+  "title": "Day Sky",
+  "base": 1,
+  "pace": 4,
+  "colors": ["#1C5FB4", "#7DB9EC", "#93A9C4", "#FFFFFF"]
+}

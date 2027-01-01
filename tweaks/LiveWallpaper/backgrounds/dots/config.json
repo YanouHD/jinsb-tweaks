@@ -1,0 +1,7 @@
+{
+  "id": "dots",
+  "title": "Dot Waves",
+  "base": 2,
+  "pace": 4,
+  "colors": ["#100C22", "#4B3A9B", "#A684F0", "#FBD9F7"]
+}
